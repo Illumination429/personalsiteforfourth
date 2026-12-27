@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="虫洞：原创角色与随笔。">
+  <meta name="theme-color" content="#f3eee4">
+  <title>虫洞 · 原创角色与随笔</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <!-- 顶部导航：五个页面共用 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="返回首页">
+        <span class="brand-name" data-site-name>虫洞</span>
+        <span class="brand-tagline" data-site-tagline>原创角色与随笔</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html" data-nav="home" aria-current="page">首页</a>
+        <a href="characters.html" data-nav="characters">角色</a>
+        <a href="essays.html" data-nav="essays">随笔</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 首页顶部概览：引文、数量、此刻干支 / 农历 / 七十二候 -->
+    <section class="home-hero container" aria-labelledby="home-title">
+      <div class="home-hero-copy">
+        <figure class="home-hero-quote">
+          <blockquote>
+            <h1 id="home-title" data-site-quote>山烟浮野去，江鹭送潮还。</h1>
+          </blockquote>
+          <figcaption class="home-hero-quote-source">——<span data-site-quote-source>姚燮《江上送客》</span></figcaption>
+        </figure>
+        <p class="home-hero-stats">
+          <span><strong id="character-count">5</strong> 位角色</span>
+          <span aria-hidden="true">·</span>
+          <span><strong id="essay-count">2</strong> 篇随笔</span>
+        </p>
+      </div>
+      <div class="home-hero-almanac" role="group" aria-label="此刻的干支、农历与七十二候">
+        <p class="home-hero-ganzhi" id="home-ganzhi">丙午年 庚子月 乙亥日 乙酉时</p>
+        <p class="home-hero-lunar" id="home-lunar">农历 11 月 19 日</p>
+        <p class="home-hero-wuhou">
+          <span class="home-hero-wuhou-label">七十二候</span>
+          <span aria-hidden="true"> · </span>
+          <span id="home-wuhou">麋角解</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 首页：前 3 位角色 -->
+    <section class="home-section container" aria-labelledby="characters-title">
+      <div class="section-head">
+        <h2 id="characters-title">角色</h2>
+        <a class="section-link" href="characters.html">全部角色</a>
+      </div>
+      <div class="character-grid" id="home-characters"></div>
+    </section>
+
+    <!-- 首页：前 3 篇随笔 -->
+    <section class="home-section container" aria-labelledby="essays-title">
+      <div class="section-head">
+        <h2 id="essays-title">随笔</h2>
+        <a class="section-link" href="essays.html">全部随笔</a>
+      </div>
+      <div class="essay-list" id="home-essays"></div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span data-year>2026</span> <span data-site-name>虫洞</span></p>
+      <p class="footer-quote">谷神飘渺帐深垂。</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="noscript">本站内容需要启用 JavaScript 才能显示，请启用后刷新页面。</div>
+  </noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/vendor/lunar.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="虫洞的随笔正文。">
+  <meta name="theme-color" content="#f3eee4">
+  <title>随笔详情 · 虫洞</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="essay">
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="返回首页">
+        <span class="brand-name" data-site-name>虫洞</span>
+        <span class="brand-tagline" data-site-tagline>原创角色与随笔</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="characters.html" data-nav="characters">角色</a>
+        <a href="essays.html" data-nav="essays" aria-current="page">随笔</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 随笔详情：js/main.js 读取地址栏里的 ?id=before-the-character 并生成内容 -->
+    <div class="container page-shell">
+      <div id="essay-detail"></div>
+    </div>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span data-year>2026</span> <span data-site-name>虫洞</span></p>
+      <p class="footer-quote">谷神飘渺帐深垂。</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="noscript">本站内容需要启用 JavaScript 才能显示，请启用后刷新页面。</div>
+  </noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
