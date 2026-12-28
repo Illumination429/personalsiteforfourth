@@ -214,7 +214,7 @@
 
       const lunarMonth = lunar.getMonth();
       const monthPrefix = lunarMonth < 0 ? "闰" : "";
-      const lunarDate = `农历 ${monthPrefix}${Math.abs(lunarMonth)} 月 ${lunar.getDay()} 日`;
+      const lunarDate = ` ${monthPrefix}${Math.abs(lunarMonth)} 月 ${lunar.getDay()} 日`;
 
       ganzhiElement.textContent = ganzhi;
       lunarElement.textContent = lunarDate;
